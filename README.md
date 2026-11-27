@@ -1,2 +1,2 @@
-# sam-hopper.github.io
+# exohopper.github.io
 my personal website! (currently under construction) 
